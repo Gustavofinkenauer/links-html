@@ -1,0 +1,54 @@
+/* Estilo base da página */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 50px;
+}
+
+h1 {
+  margin-bottom: 40px;
+  color: #333;
+}
+
+/* Área de links sociais */
+.social-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Estilo padrão dos ícones */
+.social-links a {
+  text-decoration: none;
+  font-size: 40px;
+  transition: transform 0.3s, color 0.3s;
+}
+
+/* Efeito hover */
+.social-links a:hover {
+  transform: scale(1.2);
+}
+
+/* Cores por plataforma */
+.social-links a[title="Instagram"] {
+  color: #E1306C;
+}
+
+.social-links a[title="TikTok"] {
+  color: #000000;
+}
+
+.social-links a[title="GitHub"] {
+  color: #333;
+}
+
+.social-links a[title="WhatsApp"] {
+  color: #25D366;
+}
+
+.social-links a[title="E-mail"] {
+  color: #D44638;
+}
